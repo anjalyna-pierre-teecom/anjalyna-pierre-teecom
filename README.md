@@ -1,13 +1,12 @@
-## 🛡️ Hi there 👋
+# 🛡️ Hi there 👋
 
 Just a gal who loves learning new things 🤓
 
-🔒 Physical Security Desiginer by day
+🔒 Physical Security Designer by day
 
 🎨 Crafting by night
 
 🏈 Sundays (during football season) = Status: Do Not Disturb ❌
-
 
 Otherwise find me somewhere between:
 
@@ -20,9 +19,9 @@ Otherwise find me somewhere between:
 ## 🔋 Currently Leveling Up
 
 - GitHub & version control
-- Design collaberation workflows
+- Design collaboration workflows
 - Structured documentation systems
-- Anything that streches my brian
+- Anything that stretches my brian
 
 ---
 
@@ -39,7 +38,6 @@ That means I care about:
 🖇️ Coordination that prevents rework
 
 ⚙️ Systems that work in real life - not just on paper
-
 
 <!--
 **anjalyna-pierre-teecom/anjalyna-pierre-teecom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
